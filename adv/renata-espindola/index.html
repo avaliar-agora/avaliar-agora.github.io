@@ -49,7 +49,7 @@ em{font-style:italic;color:var(--o2)}
 .ft{position:relative;justify-self:end;width:min(500px,100%)}
 .ft .arc{position:relative;height:600px;border-radius:260px 260px 0 0;background:radial-gradient(120% 80% at 50% 20%,var(--v3),var(--v) 55%,var(--v2));overflow:hidden;display:flex;align-items:flex-end;justify-content:center}
 .ft .arc:before{content:"";position:absolute;inset:26px 26px 0;border-radius:240px 240px 0 0;border:1px solid rgba(201,168,106,.35);border-bottom:0}
-.ft .arc img{position:relative;width:112%;max-width:none;filter:saturate(.92) contrast(1.04)}
+.ft .arc img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 12%}
 .selo{position:absolute;width:150px;height:150px;border-radius:50%;background:#fff;display:grid;place-items:center;left:-60px;top:46%;box-shadow:0 20px 40px -20px rgba(0,0,0,.4)}
 .selo svg{position:absolute;inset:0;animation:g 30s linear infinite}
 .selo text{fill:var(--v);font:600 12.5px Manrope;letter-spacing:.3em}
@@ -106,7 +106,7 @@ h2{font-size:clamp(36px,4vw,54px);margin:18px 0 14px;color:var(--v)}
 /* sobre */
 .sb{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
 .sb .ph{position:relative;border-radius:20px;overflow:hidden;background:radial-gradient(120% 90% at 50% 15%,var(--v3),var(--v) 60%,var(--v2));height:560px;display:flex;align-items:flex-end;justify-content:center}
-.sb .ph img{width:118%;max-width:none}
+.sb .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 20%}
 .sb .ph .nm{position:absolute;left:28px;bottom:26px;color:#fff;z-index:2}
 .sb .ph .nm small{display:block;font-size:11px;letter-spacing:.24em;color:var(--o)}
 .sb .ph .nm b{font-family:'Cormorant Garamond';font-weight:500;font-size:38px;line-height:1;text-transform:uppercase}
@@ -183,7 +183,7 @@ footer ul{list-style:none;line-height:2}
    <div class="prova"><b>★★★★★</b> 5,0 no <span class="gg">Google</span> · 53 avaliações</div>
   </div>
   <div class="ft">
-   <div class="arc"><img src="pessoa.webp" alt="Renata Espindola, advogada de imigração no Porto"></div>
+   <div class="arc"><img src="renata.webp" alt="Renata Espindola, advogada de imigração no Porto"></div>
    <div class="selo"><svg viewBox="0 0 160 160"><defs><path id="c1" d="M80,80 m-62,0 a62,62 0 1,1 124,0 a62,62 0 1,1 -124,0"/></defs><text><textPath href="#c1">ADVOGADA · IMIGRAÇÃO · PORTO ·</textPath></text></svg><b class="mono">RE</b></div>
   </div>
  </div>
@@ -248,7 +248,7 @@ footer ul{list-style:none;line-height:2}
 
 <section id="sobre" style="padding-top:40px">
  <div class="w sb">
-  <div class="ph"><img src="pessoa.webp" alt="Renata Espindola"><div class="nm"><small>Dra.</small><b>Renata<br>Espindola</b></div><div class="selo"><svg viewBox="0 0 160 160"><defs><path id="c2" d="M80,80 m-62,0 a62,62 0 1,1 124,0 a62,62 0 1,1 -124,0"/></defs><text><textPath href="#c2">ADVOGADA · IMIGRAÇÃO · PORTO ·</textPath></text></svg><b class="mono">RE</b></div></div>
+  <div class="ph"><img src="renata-sobre.webp" alt="Renata Espindola"><div class="nm"><small>Dra.</small><b>Renata<br>Espindola</b></div><div class="selo"><svg viewBox="0 0 160 160"><defs><path id="c2" d="M80,80 m-62,0 a62,62 0 1,1 124,0 a62,62 0 1,1 -124,0"/></defs><text><textPath href="#c2">ADVOGADA · IMIGRAÇÃO · PORTO ·</textPath></text></svg><b class="mono">RE</b></div></div>
   <div>
    <span class="chip">Sobre mim</span>
    <h2 class="s">À frente do escritório está <em>Renata Espindola</em></h2>
